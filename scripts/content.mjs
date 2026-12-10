@@ -21,7 +21,7 @@ export const UI = {
     heroP: "Site Reliability Engineer & Platform Engineer, especializado em sistemas distribuídos, observabilidade, automação e desenvolvimento de soluções tecnológicas confiáveis e escaláveis.",
     heroPill: "Santo André, SP · Brasil",
     cvBtn: "Currículo", cvLabel: "Baixar currículo em PDF",
-    heroFacts: [["15+", "anos em telecom e banco"], ["24x7", "operação de alta disponibilidade"], ["7", "produtos em destaque"]],
+    heroFacts: [["15+", "anos em telecom e banco"], ["24x7", "operação de alta disponibilidade"], ["8", "produtos em destaque"]],
     topoCap: "Ilustração: gateway → plataforma → mensageria → observabilidade",
     sections: {
       about: ["01 / Sobre", "Operação crítica de dia. Ferramentas open source no resto do tempo."],
@@ -82,7 +82,7 @@ export const UI = {
     heroP: "Site Reliability Engineer & Platform Engineer specialized in distributed systems, observability, automation and the development of reliable, scalable technology solutions.",
     heroPill: "Santo André, SP · Brazil",
     cvBtn: "Résumé", cvLabel: "Download résumé as PDF",
-    heroFacts: [["15+", "years in telecom and banking"], ["24x7", "high-availability operations"], ["7", "featured products"]],
+    heroFacts: [["15+", "years in telecom and banking"], ["24x7", "high-availability operations"], ["8", "featured products"]],
     topoCap: "Illustration: gateway → platform → messaging → observability",
     sections: {
       about: ["01 / About", "Mission-critical work by day. Open source tools the rest of the time."],
@@ -222,8 +222,17 @@ export const PROJECTS = [
     tech: ["Windows", "SSH", "SFTP"],
   },
   {
+    id: "droidndi", name: "DroidNDI", repo: null, icon: "droidndi.svg", site: "https://www.zashcrt.com/droidndi.html", siteLabel: { pt: "Política de privacidade", en: "Privacy policy" }, lic: null,
+    tag: { pt: "Android · NDI · OBS Studio", en: "Android · NDI · OBS Studio" }, shots: [],
+    tagline: { pt: "App gratuito e sem anúncios que transforma o celular em câmera NDI para o OBS, sem cabos e sem placa de captura.", en: "A free, ad-free app that turns your phone into an NDI camera for OBS — no cables, no capture card." },
+    problem: { pt: "Quem transmite ao vivo precisa de uma câmera melhor do que a webcam, mas cabos e placas de captura custam caro e complicam a montagem.", en: "Live streamers need a better camera than a webcam, but cables and capture cards are costly and complicate the setup." },
+    features: { pt: ["Envia vídeo e áudio do celular para receptores NDI na rede local, como o OBS", "Sem cabos e sem placa de captura", "Sem conta e sem servidor próprio: as transmissões não são armazenadas", "Gratuito e sem anúncios, hoje tratado como ferramenta de trabalho para quem transmite ao vivo"], en: ["Sends phone video and audio to NDI receivers on the local network, such as OBS", "No cables and no capture card", "No account and no own server: streams are not stored", "Free and ad-free, now treated as a working tool for people who stream live"] },
+    tech: ["Kotlin", "Android", "NDI"],
+    note: { pt: "Código-fonte privado.", en: "Closed source." },
+  },
+  {
     id: "niriun", name: "Niriun", repo: "leoberbert/Niriun", icon: "niriun.webp", lic: "Apache-2.0", second: { repo: "leoberbert/nirium-obs-plugin", label: { pt: "Plugin OBS", en: "OBS plugin" } },
-    tag: { pt: "Android · OBS Studio", en: "Android · OBS Studio" }, shots: ["niriun-1", "niriun-2"], phone: true,
+    tag: { pt: "Android · OBS Studio", en: "Android · OBS Studio" }, shots: ["niriun-1"], phone: true,
     tagline: { pt: "Transforma o celular em câmera sem fio para o OBS, com tally.", en: "Turns your phone into a wireless OBS camera, with tally." },
     problem: { pt: "Transmitir ao vivo com boa câmera exige cabos, placa de captura ou drivers de câmera virtual.", en: "Live streaming with a good camera takes cables, a capture card or virtual camera drivers." },
     features: { pt: ["Vídeo H.264 ou HEVC até 4K/60 com áudio Opus, por Wi-Fi ou USB", "Tally: borda magenta no ar, âmbar no preview", "Dupla confirmação antes de parar a transmissão ao vivo", "Plugin próprio para OBS Studio no Windows e Linux", "Sem anúncios e sem coleta de dados"], en: ["H.264 or HEVC video up to 4K/60 with Opus audio, over Wi-Fi or USB", "Tally: magenta border on air, amber on preview", "Double confirmation before stopping a live stream", "Own OBS Studio plugin for Windows and Linux", "No ads and no data collection"] },

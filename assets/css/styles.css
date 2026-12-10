@@ -144,8 +144,7 @@ details>summary:hover{text-decoration:underline}
 .frame{width:100%;height:100%;border-radius:var(--r1);overflow:hidden;border:1px solid var(--line)}
 .frame img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .5s var(--ease)}
 .proj:hover .frame img{transform:scale(1.03)}
-.proj.phone .frame{width:auto;height:100%;aspect-ratio:405/909;max-width:100%}
-.proj.phone .frame img{object-fit:contain}
+.proj.phone .frame img{object-position:top center}
 .proj .body{padding:var(--s5);display:flex;flex-direction:column;gap:var(--s3);flex:1}
 .proj .head{display:flex;gap:var(--s3);align-items:center}
 .pi{border-radius:9px;background:var(--surface2);padding:3px}
@@ -230,3 +229,8 @@ details>summary:hover{text-decoration:underline}
 @media(max-width:560px){.facts{grid-template-columns:1fr 1fr}.dlg-shots.phones{grid-template-columns:1fr 1fr}.btn{min-height:44px}.catalog{grid-template-columns:1fr}.acts.big .btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
 @media(prefers-contrast:more){:root{--line:#556;--line2:#889}}
+
+.ph{width:100%;height:100%;display:grid;place-content:center;justify-items:center;gap:var(--s3);border:1px dashed var(--line2);border-radius:var(--r1);color:var(--mu);font:var(--t-xs) var(--mono)}
+.ph img{width:72px;height:72px;border-radius:18px}
+.dlg-body.solo{grid-template-columns:1fr}
+.dlg-shots.phones{grid-template-columns:minmax(0,300px)}

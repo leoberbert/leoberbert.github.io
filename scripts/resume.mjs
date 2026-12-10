@@ -18,7 +18,7 @@ for (const lang of ["pt", "en"]) {
     return `<div class="job"><div class="row"><b>${esc(e.role[lang])} — ${esc(e.co)}</b><span>${esc(e.per[lang])}</span></div><p class="ch">${esc(e.challenge[lang])}</p><ul>${imp.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p class="tech">${esc(e.tech.join(" · "))}</p></div>`;
   }).join("");
   const earlier = EARLIER.map((e) => `<div class="row sm"><span><b>${esc(e.role[lang])}</b> — ${esc(e.co)}. ${esc(e.note[lang])}</span><span>${e.per}</span></div>`).join("");
-  const proj = PROJECTS.map((p) => `<li><b>${esc(p.name)}</b> — ${esc(p.tagline[lang])} <span class="u">github.com/${p.repo}</span></li>`).join("");
+  const proj = PROJECTS.map((p) => `<li><b>${esc(p.name)}</b> — ${esc(p.tagline[lang])} ${p.repo ? `<span class="u">github.com/${p.repo}</span>` : ""}</li>`).join("");
   const stack = STACK.map(([a, , it]) => `<div class="sk"><b>${a}:</b> ${esc(it.map((x) => x[0]).join(", "))}</div>`).join("");
   const edu = EDU[lang].map(([a, b, c]) => `<div class="row sm"><span><b>${esc(a)}</b> — ${esc(b)}</span><span>${c}</span></div>`).join("");
   const html = `<!doctype html><html lang="${UI[lang].htmlLang}"><head><meta charset="utf-8"><title>${SITE.name} — ${lang === "pt" ? "Currículo" : "Résumé"}</title>

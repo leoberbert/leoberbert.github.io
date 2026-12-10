@@ -41,12 +41,12 @@ const topo = (cap) => `
 </figure>`;
 
 function projectCard(p, L, lang, base, detailId) {
-  const d = gh.repos[p.repo];
+  const d = p.repo ? gh.repos[p.repo] : null;
   const stars = d?.stars ? `<span class="meta-i" title="${L.oss.stars}">${I.star}${d.stars}</span>` : "";
   const rel = d?.release ? `<span class="meta-i">${esc(d.release)}</span>` : "";
   const shot = p.shots[0];
-  const img = existsSync(new URL(`assets/img/projects/${shot}.webp`, root))
-    ? `<img src="${base}assets/img/projects/${shot}.webp" alt="${esc(L.projLabels.shotOf)} ${esc(p.name)}" width="${p.phone ? 405 : 1200}" height="${p.phone ? 909 : 750}" loading="lazy" decoding="async">` : "";
+  const img = !shot ? `<div class="ph"><img src="${base}assets/img/icons/${p.icon}" alt="" width="96" height="96" loading="lazy"><span>${esc(p.name)}</span></div>` : existsSync(new URL(`assets/img/projects/${shot}.webp`, root))
+    ? `<img src="${base}assets/img/projects/${shot}.webp" alt="${esc(L.projLabels.shotOf)} ${esc(p.name)}" width="${p.phone ? 540 : 1200}" height="${p.phone ? 960 : 750}" loading="lazy" decoding="async">` : "";
   return `
 <article class="card proj${p.phone ? " phone" : ""}" id="p-${p.id}">
   <div class="shot"><div class="frame">${img}</div></div>
@@ -56,8 +56,8 @@ function projectCard(p, L, lang, base, detailId) {
     <div class="meta">${stars}${rel}<span class="meta-i">${esc(p.tech[0])}</span>${p.lic ? `<span class="meta-i">${esc(p.lic)}</span>` : ""}</div>
     <div class="acts">
       <button class="btn sm" type="button" data-open="${detailId}" aria-haspopup="dialog">${lang === "pt" ? "Detalhes" : "Details"}</button>
-      <a class="btn sm ghost" href="https://github.com/${p.repo}" rel="noopener">${I.gh}GitHub</a>
-      ${p.site ? `<a class="btn sm ghost" href="${p.site}" rel="noopener">${I.ext}${L.projLabels.site}</a>` : ""}
+      ${p.repo ? `<a class="btn sm ghost" href="https://github.com/${p.repo}" rel="noopener">${I.gh}GitHub</a>` : ""}
+      ${p.site ? `<a class="btn sm ghost" href="${p.site}" rel="noopener">${I.ext}${p.siteLabel ? esc(p.siteLabel[lang]) : L.projLabels.site}</a>` : ""}
     </div>
   </div>
 </article>`;
@@ -69,8 +69,8 @@ function projectDialog(p, L, lang, base, id) {
   return `
 <dialog id="${id}" class="dlg" aria-labelledby="${id}-t">
   <form method="dialog" class="dlg-bar"><h3 id="${id}-t"><img src="${base}assets/img/icons/${p.icon}" alt="" width="28" height="28"> ${esc(p.name)}</h3><button class="icon-btn" aria-label="${lang === "pt" ? "Fechar" : "Close"}">${I.x}</button></form>
-  <div class="dlg-body">
-    <div class="dlg-shots${p.phone ? " phones" : ""}">${shots}</div>
+  <div class="dlg-body${p.shots.length ? "" : " solo"}">
+    ${p.shots.length ? `<div class="dlg-shots${p.phone ? " phones" : ""}">${shots}</div>` : ""}
     <div class="dlg-text">
       <p class="lead">${esc(p.tagline[lang])}</p>
       ${p.note ? `<p class="note">${esc(p.note[lang])}</p>` : ""}
@@ -78,9 +78,9 @@ function projectDialog(p, L, lang, base, id) {
       <h4>${P.features}</h4><ul>${p.features[lang].map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
       <h4>${P.stack}</h4><p class="chips">${p.tech.map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</p>
       <div class="acts">
-        <a class="btn" href="https://github.com/${p.repo}" rel="noopener">${I.gh}${P.repo}</a>
+        ${p.repo ? `<a class="btn" href="https://github.com/${p.repo}" rel="noopener">${I.gh}${P.repo}</a>` : ""}
         ${p.second ? `<a class="btn ghost" href="https://github.com/${p.second.repo}" rel="noopener">${I.gh}${esc(p.second.label[lang])}</a>` : ""}
-        ${p.site ? `<a class="btn ghost" href="${p.site}" rel="noopener">${I.ext}${P.site}</a>` : ""}
+        ${p.site ? `<a class="btn ghost" href="${p.site}" rel="noopener">${I.ext}${p.siteLabel ? esc(p.siteLabel[lang]) : P.site}</a>` : ""}
         ${p.press ? `<a class="btn ghost" href="${p.press}" rel="noopener">${I.ext}${esc(p.pressLabel[lang])}</a>` : ""}
       </div>
     </div>
@@ -111,7 +111,7 @@ function page(lang) {
     "@graph": [
       { "@type": "Person", "@id": SITE.url + "/#person", name: SITE.name, url: SITE.url + "/", image: SITE.url + "/assets/og.png", jobTitle: "Software Engineer III", description: L.desc, worksFor: { "@type": "Organization", name: "Bradesco" }, alumniOf: [{ "@type": "CollegeOrUniversity", name: "Estácio" }, { "@type": "CollegeOrUniversity", name: "Universidade do Grande ABC" }], address: { "@type": "PostalAddress", addressLocality: "Santo André", addressRegion: "SP", addressCountry: "BR" }, sameAs: [SITE.linkedin, SITE.github], knowsLanguage: ["pt", "en", "es"], knowsAbout: ["Site Reliability Engineering", "Platform Engineering", "Observability", "Kubernetes", "DevOps", "Distributed systems", "Open source software"] },
       { "@type": "WebSite", "@id": SITE.url + "/#site", url: SITE.url + "/", name: SITE.name, inLanguage: ["pt-BR", "en"], publisher: { "@id": SITE.url + "/#person" } },
-      ...PROJECTS.map((p) => ({ "@type": "SoftwareSourceCode", name: p.name, description: p.tagline[lang], codeRepositoryUrl: `https://github.com/${p.repo}`, programmingLanguage: p.tech[0], author: { "@id": SITE.url + "/#person" } })),
+      ...PROJECTS.map((p) => ({ "@type": p.repo ? "SoftwareSourceCode" : "SoftwareApplication", name: p.name, description: p.tagline[lang], ...(p.repo ? { codeRepositoryUrl: `https://github.com/${p.repo}` } : {}), programmingLanguage: p.tech[0], author: { "@id": SITE.url + "/#person" } })),
     ],
   };
 
