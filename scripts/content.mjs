@@ -281,13 +281,13 @@ export const STACK = [
 ];
 
 export const ARTICLES = [
-  { t: "Rundeck — Um Poderoso Agendador de Tarefas", s: "LinkedIn · Viva o Linux", y: "2020", u: "https://www.linkedin.com/in/leoberbert/details/publications/" },
+  { t: "Rundeck — Um Poderoso Agendador de Tarefas", s: "Viva o Linux", y: "2020", u: "https://www.vivaolinux.com.br/artigo/Rundeck-Um-Poderoso-Agendador-de-Tarefas/" },
   { t: "Instalando Apache, PHP e PostgreSQL no Slackware", s: "Viva o Linux", y: "2007", u: "http://www.vivaolinux.com.br/artigo/Instalando-Apache-PHP-e-PostgreSQL-no-Slackware-12-(compilando)/" },
-  { t: "Gerando gráficos sem mistérios no MRTG (Debian)", s: "Viva o Linux", y: "2007" },
-  { t: "SuperDNS: solução definitiva para DNS dinâmico", s: "Viva o Linux", y: "2006" },
-  { t: "Monitorando as conversas do MSN", s: "Viva o Linux", y: "2006" },
-  { t: "Solucionando problemas no sistema de arquivos", s: "Viva o Linux", y: "2005" },
-  { t: "Detectando vulnerabilidades com o Nessus", s: "Viva o Linux", y: "2005" },
+  { t: "Gerando gráficos sem mistérios no MRTG (Debian)", s: "Viva o Linux", y: "2007", u: "http://www.vivaolinux.com.br/artigo/Gerando-graficos-sem-misterios-no-MRTG-%28Debian%29/" },
+  { t: "SuperDNS: solução definitiva para DNS dinâmico", s: "Viva o Linux", y: "2006", u: "http://www.vivaolinux.com.br/artigo/SuperDNS-Solucao-definitiva-para-DNS-dinamico/" },
+  { t: "Monitorando as conversas do MSN", s: "Viva o Linux", y: "2006", u: "http://www.vivaolinux.com.br/artigo/Monitorando-as-conversas-do-MSN/" },
+  { t: "Solucionando problemas no sistema de arquivos", s: "Viva o Linux", y: "2005", u: "http://www.vivaolinux.com.br/artigo/Solucionando-problemas-no-sistema-de-arquivos/" },
+  { t: "Detectando vulnerabilidades com o Nessus", s: "Viva o Linux", y: "2005", u: "http://www.vivaolinux.com.br/artigo/Detectando-vulnerabilidades-com-o-Nessus-1/" },
 ];
 
 export const CERTS = [
