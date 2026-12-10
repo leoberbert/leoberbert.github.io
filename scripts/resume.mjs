@@ -7,8 +7,8 @@ const T = {
   en: { sum: "Summary", exp: "Experience", earlier: "Earlier experience", proj: "Open source projects and products", stack: "Technical skills", edu: "Education", lang: "Languages", langs: "English · Spanish", cert: "Courses and certifications", title: "Software Engineer III · Site Reliability & Platform Engineer" },
 };
 const SUM = {
-  pt: "Engenheiro de software, SRE e Platform Engineer com mais de 15 anos em ambientes corporativos de alta complexidade (telecom e banco): operações 24x7, microserviços, Kubernetes, OpenShift, API Gateways, mensageria e observabilidade. Criador de ferramentas open source como Zash Terminal, Ashy Terminal, Yetty e Niriun.",
-  en: "Software engineer, SRE and Platform Engineer with 15+ years in highly complex enterprise environments (telecom and banking): 24x7 operations, microservices, Kubernetes, OpenShift, API gateways, messaging and observability. Creator of open source tools such as Zash Terminal, Ashy Terminal, Yetty and Niriun.",
+  pt: "Engenheiro de software (Java, Maven, Spring), SRE e Platform Engineer com mais de 15 anos em ambientes corporativos de alta complexidade (telecom e banco): microserviços na AWS e na Azure, operações 24x7, Kubernetes, OpenShift, API Gateways, mensageria e observabilidade. Criador de ferramentas open source como Zash Terminal, Ashy Terminal, Yetty e Niriun.",
+  en: "Software engineer (Java, Maven, Spring), SRE and Platform Engineer with 15+ years in highly complex enterprise environments (telecom and banking): microservices on AWS and Azure, 24x7 operations, Kubernetes, OpenShift, API gateways, messaging and observability. Creator of open source tools such as Zash Terminal, Ashy Terminal, Yetty and Niriun.",
 };
 mkdirSync(new URL("../.cache/", import.meta.url), { recursive: true });
 for (const lang of ["pt", "en"]) {

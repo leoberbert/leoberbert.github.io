@@ -109,7 +109,7 @@ function page(lang) {
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Person", "@id": SITE.url + "/#person", name: SITE.name, url: SITE.url + "/", image: SITE.url + "/assets/og.png", jobTitle: "Software Engineer III", description: L.desc, worksFor: { "@type": "Organization", name: "Bradesco" }, alumniOf: [{ "@type": "CollegeOrUniversity", name: "Estácio" }, { "@type": "CollegeOrUniversity", name: "Universidade do Grande ABC" }], address: { "@type": "PostalAddress", addressLocality: "Santo André", addressRegion: "SP", addressCountry: "BR" }, sameAs: [SITE.linkedin, SITE.github], knowsLanguage: ["pt", "en", "es"], knowsAbout: ["Google Cloud", "Microsoft Azure", "Oracle Cloud Infrastructure", "Amazon Web Services", "Rust", "Linux", "Site Reliability Engineering", "Platform Engineering", "Observability", "Kubernetes", "DevOps", "Distributed systems", "Open source software"] },
+      { "@type": "Person", "@id": SITE.url + "/#person", name: SITE.name, url: SITE.url + "/", image: SITE.url + "/assets/og.png", jobTitle: "Software Engineer III (Java, SRE)", description: L.desc, worksFor: { "@type": "Organization", name: "Bradesco" }, alumniOf: [{ "@type": "CollegeOrUniversity", name: "Estácio" }, { "@type": "CollegeOrUniversity", name: "Universidade do Grande ABC" }], address: { "@type": "PostalAddress", addressLocality: "Santo André", addressRegion: "SP", addressCountry: "BR" }, sameAs: [SITE.linkedin, SITE.github], knowsLanguage: ["pt", "en", "es"], knowsAbout: ["Java", "Spring", "Maven", "Microservices", "Google Cloud", "Microsoft Azure", "Oracle Cloud Infrastructure", "Amazon Web Services", "Rust", "Linux", "Site Reliability Engineering", "Platform Engineering", "Observability", "Kubernetes", "DevOps", "Distributed systems", "Open source software"] },
       { "@type": "WebSite", "@id": SITE.url + "/#site", url: SITE.url + "/", name: SITE.name, inLanguage: ["pt-BR", "en"], publisher: { "@id": SITE.url + "/#person" } },
       ...PROJECTS.map((p) => ({ "@type": p.repo ? "SoftwareSourceCode" : "SoftwareApplication", name: p.name, description: p.tagline[lang], ...(p.repo ? { codeRepositoryUrl: `https://github.com/${p.repo}` } : {}), programmingLanguage: p.tech[0], author: { "@id": SITE.url + "/#person" } })),
     ],
@@ -205,7 +205,7 @@ function page(lang) {
   <h3 class="sub-h">${DEPTH[lang].heading} · ${DEPTH[lang].cloudTitle}</h3>
   <p class="lead sm">${DEPTH[lang].cloudNote}</p>
   <div class="clouds">${CLOUDS.map((c) => `<div class="card cloud"><h4>${icon(c.icon)}${esc(c.name)}</h4><p class="chips">${c.services.map((s) => `<span class="chip">${esc(s)}</span>`).join("")}</p></div>`).join("")}</div>
-  <div class="depth">${["rust", "linux"].map((k) => { const d = DEPTH[lang][k]; return `<div class="card"><h4>${icon(d.icon)}${d.title}</h4><ul>${d.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`; }).join("")}</div>
+  <div class="depth">${["java", "rust", "linux"].map((k) => { const d = DEPTH[lang][k]; return `<div class="card"><h4>${icon(d.icon)}${d.title}</h4><ul>${d.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`; }).join("")}</div>
 </div></section>
 
 <section id="oss" class="sec"><div class="wrap">${sec("oss")}

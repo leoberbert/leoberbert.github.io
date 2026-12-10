@@ -12,13 +12,13 @@ export const SITE = {
 export const UI = {
   pt: {
     lang: "pt-BR", htmlLang: "pt-BR", other: "en", otherLabel: "EN",
-    title: "Leonardo Berbert — Site Reliability & Platform Engineer",
-    desc: "Site Reliability Engineer e Platform Engineer com mais de 15 anos em sistemas distribuídos, observabilidade e automação. Criador de Zash Terminal, Ashy Terminal, Yetty e Niriun.",
+    title: "Leonardo Berbert — Software Engineer, SRE & Platform Engineer",
+    desc: "Engenheiro de Software e SRE com mais de 15 anos em sistemas distribuídos. Hoje desenvolve microserviços em Java (Maven, Spring) na AWS e na Azure. Criador de Zash Terminal, Ashy Terminal, Yetty e Niriun.",
     skip: "Ir para o conteúdo", nav: { about: "Sobre", exp: "Experiência", proj: "Projetos", stack: "Stack", oss: "Open Source", pubs: "Publicações", contact: "Contato" },
     theme: "Alternar tema", langSwitch: "Switch to English", menu: "Menu",
-    heroKicker: "Software Engineer III · SRE · Platform Engineer",
+    heroKicker: "Software Engineer III · Java · SRE · Platform Engineer",
     heroH1a: "Engineering reliable systems.", heroH1b: "Building meaningful solutions.",
-    heroP: "Site Reliability Engineer & Platform Engineer, especializado em sistemas distribuídos, observabilidade, automação e desenvolvimento de soluções tecnológicas confiáveis e escaláveis.",
+    heroP: "Engenheiro de Software e Site Reliability Engineer: microserviços em Java, sistemas distribuídos, observabilidade, automação e nuvem (AWS, Azure, GCP e OCI) para construir soluções confiáveis e escaláveis.",
     heroPill: "Santo André, SP · Brasil",
     cvBtn: "Currículo", cvLabel: "Baixar currículo em PDF",
     heroFacts: [["15+", "anos em telecom e banco"], ["24x7", "operação de alta disponibilidade"], ["8", "produtos em destaque"]],
@@ -35,7 +35,7 @@ export const UI = {
     about: [
       "Atuo em Engenharia de Software, SRE, Platform Engineering e Observabilidade, com foco em confiabilidade, escalabilidade e evolução de plataformas críticas.",
       "Passei mais de 15 anos no ecossistema da TIM Brasil, em operações 24x7, arquiteturas de microserviços, Kubernetes, OpenShift, API Gateways e mensageria distribuída. Participei da modernização da plataforma FASTDATA, incluindo a migração de cargas do GemFire para o Google Cloud Bigtable.",
-      "Hoje sou Software Engineer III no Bradesco, no projeto Bradescard México. Fora do expediente, transformo necessidades reais da minha rotina em ferramentas open source — de terminais SSH a apps para streaming.",
+      "Hoje sou Software Engineer III no Bradesco, no projeto Bradescard México, como engenheiro de software e desenvolvedor Java: construo microserviços com Maven e Spring e trabalho com serviços na AWS e na Azure. Fora do expediente, transformo necessidades reais da minha rotina em ferramentas open source — de terminais SSH a apps para streaming.",
     ],
     values: [
       ["Confiabilidade", "Observabilidade e detecção proativa de incidentes antes de o usuário perceber o problema."],
@@ -73,13 +73,13 @@ export const UI = {
   },
   en: {
     lang: "en", htmlLang: "en", other: "pt", otherLabel: "PT",
-    title: "Leonardo Berbert — Site Reliability & Platform Engineer",
-    desc: "Site Reliability Engineer and Platform Engineer with 15+ years in distributed systems, observability and automation. Creator of Zash Terminal, Ashy Terminal, Yetty and Niriun.",
+    title: "Leonardo Berbert — Software Engineer, SRE & Platform Engineer",
+    desc: "Software Engineer and SRE with 15+ years in distributed systems. Today building Java microservices (Maven, Spring) on AWS and Azure. Creator of Zash Terminal, Ashy Terminal, Yetty and Niriun.",
     skip: "Skip to content", nav: { about: "About", exp: "Experience", proj: "Projects", stack: "Stack", oss: "Open Source", pubs: "Publications", contact: "Contact" },
     theme: "Toggle theme", langSwitch: "Mudar para português", menu: "Menu",
-    heroKicker: "Software Engineer III · SRE · Platform Engineer",
+    heroKicker: "Software Engineer III · Java · SRE · Platform Engineer",
     heroH1a: "Engineering reliable systems.", heroH1b: "Building meaningful solutions.",
-    heroP: "Site Reliability Engineer & Platform Engineer specialized in distributed systems, observability, automation and the development of reliable, scalable technology solutions.",
+    heroP: "Software Engineer and Site Reliability Engineer: Java microservices, distributed systems, observability, automation and cloud (AWS, Azure, GCP and OCI) to build reliable, scalable solutions.",
     heroPill: "Santo André, SP · Brazil",
     cvBtn: "Résumé", cvLabel: "Download résumé as PDF",
     heroFacts: [["15+", "years in telecom and banking"], ["24x7", "high-availability operations"], ["8", "featured products"]],
@@ -96,7 +96,7 @@ export const UI = {
     about: [
       "I work across Software Engineering, SRE, Platform Engineering and Observability, focused on the reliability, scalability and evolution of critical platforms.",
       "I spent more than 15 years in the TIM Brasil ecosystem, running 24x7 operations, microservice architectures, Kubernetes, OpenShift, API gateways and distributed messaging. I took part in the modernization of the FASTDATA platform, including moving workloads from GemFire to Google Cloud Bigtable.",
-      "Today I am a Software Engineer III at Bradesco, on the Bradescard Mexico project. Outside work, I turn real problems from my daily routine into open source tools — from SSH terminals to streaming apps.",
+      "Today I am a Software Engineer III at Bradesco, on the Bradescard Mexico project, working as a software engineer and Java developer: I build microservices with Maven and Spring and work with AWS and Azure services. Outside work, I turn real problems from my daily routine into open source tools — from SSH terminals to streaming apps.",
     ],
     values: [
       ["Reliability", "Observability and proactive incident detection, before users notice the problem."],
@@ -138,9 +138,12 @@ export const UI = {
 export const EXP = [
   {
     co: "Bradesco", role: { pt: "Software Engineer III", en: "Software Engineer III" }, per: { pt: "ago 2026 — atual", en: "Aug 2026 — present" }, loc: { pt: "Osasco, SP · Híbrido", en: "Osasco, SP · Hybrid" },
-    challenge: { pt: "Engenharia de software e integração em ambiente bancário no projeto Bradescard México.", en: "Software engineering and integration in a banking environment on the Bradescard Mexico project." },
-    impact: { pt: "Atuação em engenharia de software, SRE, observabilidade e arquitetura de integração.", en: "Working across software engineering, SRE, observability and integration architecture." },
-    tech: ["Cloud Native", "SRE", "Observabilidade"], open: true,
+    challenge: { pt: "Desenvolver microserviços para o projeto Bradescard México, em ambiente bancário, com confiabilidade e escalabilidade.", en: "Build microservices for the Bradescard Mexico project, in a banking environment, with reliability and scalability." },
+    impact: {
+      pt: ["Engenharia de software e desenvolvimento Java de microserviços com Maven e Spring.", "Uso de serviços em nuvem na AWS e na Azure.", "Aplico a base de SRE e observabilidade adquirida na TIM à construção de serviços confiáveis e escaláveis."],
+      en: ["Software engineering and Java development of microservices with Maven and Spring.", "Working with cloud services on AWS and Azure.", "Applying the SRE and observability foundation built at TIM to the design of reliable, scalable services."],
+    },
+    tech: ["Java", "Maven", "Spring", "Microserviços", "AWS", "Azure"], open: true,
   },
   {
     co: "TIM Brasil", role: { pt: "Especialista Sênior em TI", en: "Senior IT Specialist" }, per: { pt: "mar 2022 — ago 2026", en: "Mar 2022 — Aug 2026" }, loc: { pt: "Remoto", en: "Remote" },
@@ -268,9 +271,9 @@ export const MORE = [
 // [domínio pt, domínio en, [[rótulo, ícone|null]]]
 export const STACK = [
   ["Cloud & Infrastructure", "Cloud & Infrastructure", [["GCP", "googlecloud"], ["Azure", "microsoftazure"], ["OCI", "oracle"], ["AWS", "amazonwebservices"], ["Linux", "linux"], ["Arch Linux", "archlinux"], ["NixOS", "nixos"], ["Debian", "debian"], ["Fedora", "fedora"], ["AIX", null], ["Vagrant", "vagrant"]]],
-  ["Containers & Orchestration", "Containers & Orchestration", [["Kubernetes", "kubernetes"], ["OpenShift", "redhatopenshift"], ["Docker", "docker"], ["Istio", "istio"], ["AKS · GKE · OKE", null], ["Flatpak", "flatpak"]]],
+  ["Containers & Orchestration", "Containers & Orchestration", [["Kubernetes", "kubernetes"], ["OpenShift", "redhatopenshift"], ["Docker", "docker"], ["Istio", "istio"], ["Microserviços", null], ["AKS · GKE · OKE", null], ["Flatpak", "flatpak"]]],
   ["Observability & Monitoring", "Observability & Monitoring", [["Prometheus", "prometheus"], ["Grafana", "grafana"], ["Elasticsearch", "elasticsearch"], ["Logstash", "logstash"], ["Kibana", "kibana"], ["InfluxDB", "influxdb"], ["Telegraf", null], ["OpenTelemetry", "opentelemetry"], ["AppDynamics", null], ["Graylog", null], ["NetCool", null]]],
-  ["Programming Languages", "Programming Languages", [["Python", "python"], ["Go", "go"], ["Rust", "rust"], ["Kotlin", "kotlin"], ["C++", "cplusplus"], ["TypeScript", "typescript"], ["JavaScript", "javascript"], ["Shell", "gnubash"], ["Perl", "perl"], ["Java", "openjdk"], ["AWK", null], ["PL/SQL", null]]],
+  ["Programming Languages", "Programming Languages", [["Python", "python"], ["Go", "go"], ["Rust", "rust"], ["Kotlin", "kotlin"], ["C++", "cplusplus"], ["TypeScript", "typescript"], ["JavaScript", "javascript"], ["Shell", "gnubash"], ["Perl", "perl"], ["Java", "openjdk"], ["Maven", "apachemaven"], ["Spring", "spring"], ["AWK", null], ["PL/SQL", null]]],
   ["Databases & Messaging", "Databases & Messaging", [["Kafka", "apachekafka"], ["RabbitMQ", "rabbitmq"], ["MongoDB", "mongodb"], ["Redis", "redis"], ["Oracle", "oracle"], ["PostgreSQL", "postgresql"], ["SQLite", "sqlite"], ["GemFire", null], ["Bigtable", "googlecloud"]]],
   ["Automation & CI/CD", "Automation & CI/CD", [["Terraform", "terraform"], ["Ansible", "ansible"], ["Jenkins", "jenkins"], ["GitHub Actions", "githubactions"], ["GitLab", "gitlab"], ["Git", "git"], ["GitOps", null], ["Rundeck", null], ["Control-M", null], ["Kong", "kong"], ["WSO2", null]]],
   ["Desktop, Mobile & Tooling", "Desktop, Mobile & Tooling", [["GTK4", "gtk"], ["libadwaita", "gnome"], ["Iced (Rust)", null], ["Jetpack Compose", "android"], ["OBS Studio", "obsstudio"], ["Neovim", "neovim"], ["tmux", "tmux"], ["Wireshark / PCAP", "wireshark"], ["AppImage", null]]],
@@ -304,11 +307,13 @@ export const CLOUDS = [
 export const DEPTH = {
   pt: {
     heading: "Em profundidade", cloudTitle: "Nuvem", cloudNote: "Multi-cloud: Kubernetes gerenciado, rede, armazenamento, observabilidade e infraestrutura como código em quatro provedores.",
+    java: { title: "Java e microserviços", icon: "openjdk", items: ["Bradesco (Bradescard México): desenvolvimento Java de microserviços com Maven e Spring", "Serviços em nuvem na AWS e na Azure no dia a dia de desenvolvimento", "TIM: arquitetura e administração de microserviços (web API, REST, HTTP/HTTPS) com Java, Spring Boot e Swagger", "Mensageria e dados: Kafka, RabbitMQ, MongoDB e Redis em arquiteturas distribuídas"] },
     rust: { title: "Rust", icon: "rust", items: ["Yetty: cliente de terminal para Windows e Linux com SSH, SFTP, Telnet, serial e RDP", "ClipForge: app desktop com Iced, tarefas assíncronas e processos externos por vetor de argumentos, sem shell", "Toknix: monitor de uso de tokens de IA com servidor HTTP local, atualização por SSE e AppImage", "Distribuição por GitHub Actions: AppImage para Linux e zip para Windows"] },
     linux: { title: "Linux", icon: "linux", items: ["Administração de servidores Linux, FreeBSD e OpenBSD desde 2006; Linux e AIX em produção na TIM", "Apps desktop nativos em GTK4 e libadwaita (Zash Terminal, Ashy Terminal, OBS Toys)", "Empacotamento e distribuição: AUR, Debian/Ubuntu, Fedora, openSUSE, Gentoo, NixOS, Flatpak e AppImage", "BigCommunity: código, pacotes e automações para BigLinux e Manjaro desde jan/2025", "Artigos sobre Slackware, Debian, ext2/fsck, MRTG e Nessus"] },
   },
   en: {
     heading: "In depth", cloudTitle: "Cloud", cloudNote: "Multi-cloud: managed Kubernetes, networking, storage, observability and infrastructure as code across four providers.",
+    java: { title: "Java and microservices", icon: "openjdk", items: ["Bradesco (Bradescard Mexico): Java microservice development with Maven and Spring", "Cloud services on AWS and Azure in day-to-day development", "TIM: architecture and operation of microservices (web API, REST, HTTP/HTTPS) with Java, Spring Boot and Swagger", "Messaging and data: Kafka, RabbitMQ, MongoDB and Redis in distributed architectures"] },
     rust: { title: "Rust", icon: "rust", items: ["Yetty: terminal client for Windows and Linux with SSH, SFTP, Telnet, serial and RDP", "ClipForge: desktop app with Iced, async tasks and external processes via argument arrays, no shell", "Toknix: AI token usage monitor with a local HTTP server, SSE updates and AppImage", "Shipped via GitHub Actions: AppImage for Linux and zip for Windows"] },
     linux: { title: "Linux", icon: "linux", items: ["Linux, FreeBSD and OpenBSD server administration since 2006; Linux and AIX in production at TIM", "Native desktop apps on GTK4 and libadwaita (Zash Terminal, Ashy Terminal, OBS Toys)", "Packaging and distribution: AUR, Debian/Ubuntu, Fedora, openSUSE, Gentoo, NixOS, Flatpak and AppImage", "BigCommunity: code, packages and automation for BigLinux and Manjaro since Jan 2025", "Articles on Slackware, Debian, ext2/fsck, MRTG and Nessus"] },
   },
