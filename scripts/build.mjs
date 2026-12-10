@@ -1,6 +1,6 @@
 // Gerador estático sem dependências: node scripts/build.mjs
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
-import { SITE, UI, EXP, EARLIER, EDU, PROJECTS, MORE, STACK, ARTICLES, CERTS } from "./content.mjs";
+import { SITE, UI, EXP, EARLIER, EDU, PROJECTS, MORE, STACK, ARTICLES, CERTS, CLOUDS, DEPTH } from "./content.mjs";
 
 const root = new URL("../", import.meta.url);
 const read = (p) => readFileSync(new URL(p, root), "utf8");
@@ -109,7 +109,7 @@ function page(lang) {
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Person", "@id": SITE.url + "/#person", name: SITE.name, url: SITE.url + "/", image: SITE.url + "/assets/og.png", jobTitle: "Software Engineer III", description: L.desc, worksFor: { "@type": "Organization", name: "Bradesco" }, alumniOf: [{ "@type": "CollegeOrUniversity", name: "Estácio" }, { "@type": "CollegeOrUniversity", name: "Universidade do Grande ABC" }], address: { "@type": "PostalAddress", addressLocality: "Santo André", addressRegion: "SP", addressCountry: "BR" }, sameAs: [SITE.linkedin, SITE.github], knowsLanguage: ["pt", "en", "es"], knowsAbout: ["Site Reliability Engineering", "Platform Engineering", "Observability", "Kubernetes", "DevOps", "Distributed systems", "Open source software"] },
+      { "@type": "Person", "@id": SITE.url + "/#person", name: SITE.name, url: SITE.url + "/", image: SITE.url + "/assets/og.png", jobTitle: "Software Engineer III", description: L.desc, worksFor: { "@type": "Organization", name: "Bradesco" }, alumniOf: [{ "@type": "CollegeOrUniversity", name: "Estácio" }, { "@type": "CollegeOrUniversity", name: "Universidade do Grande ABC" }], address: { "@type": "PostalAddress", addressLocality: "Santo André", addressRegion: "SP", addressCountry: "BR" }, sameAs: [SITE.linkedin, SITE.github], knowsLanguage: ["pt", "en", "es"], knowsAbout: ["Google Cloud", "Microsoft Azure", "Oracle Cloud Infrastructure", "Amazon Web Services", "Rust", "Linux", "Site Reliability Engineering", "Platform Engineering", "Observability", "Kubernetes", "DevOps", "Distributed systems", "Open source software"] },
       { "@type": "WebSite", "@id": SITE.url + "/#site", url: SITE.url + "/", name: SITE.name, inLanguage: ["pt-BR", "en"], publisher: { "@id": SITE.url + "/#person" } },
       ...PROJECTS.map((p) => ({ "@type": p.repo ? "SoftwareSourceCode" : "SoftwareApplication", name: p.name, description: p.tagline[lang], ...(p.repo ? { codeRepositoryUrl: `https://github.com/${p.repo}` } : {}), programmingLanguage: p.tech[0], author: { "@id": SITE.url + "/#person" } })),
     ],
@@ -202,6 +202,10 @@ function page(lang) {
 
 <section id="stack" class="sec"><div class="wrap">${sec("stack")}
   <div class="stack">${stack}</div><p class="fine">${L.stackNote}</p>
+  <h3 class="sub-h">${DEPTH[lang].heading} · ${DEPTH[lang].cloudTitle}</h3>
+  <p class="lead sm">${DEPTH[lang].cloudNote}</p>
+  <div class="clouds">${CLOUDS.map((c) => `<div class="card cloud"><h4>${icon(c.icon)}${esc(c.name)}</h4><p class="chips">${c.services.map((s) => `<span class="chip">${esc(s)}</span>`).join("")}</p></div>`).join("")}</div>
+  <div class="depth">${["rust", "linux"].map((k) => { const d = DEPTH[lang][k]; return `<div class="card"><h4>${icon(d.icon)}${d.title}</h4><ul>${d.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`; }).join("")}</div>
 </div></section>
 
 <section id="oss" class="sec"><div class="wrap">${sec("oss")}

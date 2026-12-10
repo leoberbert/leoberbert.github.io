@@ -1,6 +1,6 @@
 // Gera .cache/cv-{pt,en}.html (A4, uma coluna, ATS-friendly). O PDF é impresso a partir daí (scripts/pdf.md).
 import { writeFileSync, mkdirSync } from "node:fs";
-import { SITE, UI, EXP, EARLIER, EDU, PROJECTS, STACK, CERTS } from "./content.mjs";
+import { SITE, UI, EXP, EARLIER, EDU, PROJECTS, STACK, CERTS, CLOUDS } from "./content.mjs";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const T = {
   pt: { sum: "Resumo", exp: "Experiência", earlier: "Experiências anteriores", proj: "Projetos open source e produtos", stack: "Competências técnicas", edu: "Formação", lang: "Idiomas", langs: "Inglês · Espanhol", cert: "Cursos e certificações", title: "Software Engineer III · Site Reliability & Platform Engineer" },
@@ -19,7 +19,7 @@ for (const lang of ["pt", "en"]) {
   }).join("");
   const earlier = EARLIER.map((e) => `<div class="row sm"><span><b>${esc(e.role[lang])}</b> — ${esc(e.co)}. ${esc(e.note[lang])}</span><span>${e.per}</span></div>`).join("");
   const proj = PROJECTS.map((p) => `<li><b>${esc(p.name)}</b> — ${esc(p.tagline[lang])} ${p.repo ? `<span class="u">github.com/${p.repo}</span>` : ""}</li>`).join("");
-  const stack = STACK.map(([a, , it]) => `<div class="sk"><b>${a}:</b> ${esc(it.map((x) => x[0]).join(", "))}</div>`).join("");
+  const stack = STACK.map(([a, , it]) => `<div class="sk"><b>${a}:</b> ${esc(it.map((x) => x[0]).join(", "))}</div>`).join("") + CLOUDS.map((c) => `<div class="sk"><b>${c.name}:</b> ${esc(c.services.join(", "))}</div>`).join("");
   const edu = EDU[lang].map(([a, b, c]) => `<div class="row sm"><span><b>${esc(a)}</b> — ${esc(b)}</span><span>${c}</span></div>`).join("");
   const html = `<!doctype html><html lang="${UI[lang].htmlLang}"><head><meta charset="utf-8"><title>${SITE.name} — ${lang === "pt" ? "Currículo" : "Résumé"}</title>
 <style>

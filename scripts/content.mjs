@@ -292,3 +292,24 @@ export const CERTS = [
   ["Curso de Apache Kafka", "Full Cycle · 2024"], ["Curso de RabbitMQ", "Full Cycle · 2024"], ["Introdução a OpenTelemetry", "Full Cycle · 2024"],
   ["Arquitetura hexagonal · SOLID Express", "Full Cycle · 2024"], ["TIM Agile Advanced", "SETA · 2024"],
 ];
+
+// Expertise em profundidade. Serviços de nuvem confirmados pelo próprio Leonardo (2026-12-10).
+export const CLOUDS = [
+  { name: "Google Cloud", icon: "googlecloud", services: ["GKE", "Compute Engine", "Bigtable", "Cloud Storage", "VPC", "Cloud Monitoring", "Pub/Sub", "BigQuery", "Cloud Run", "IAM"] },
+  { name: "Microsoft Azure", icon: "microsoftazure", services: ["AKS", "Virtual Machines", "Blob Storage", "Azure Monitor", "Azure DevOps", "Virtual Network", "Container Registry"] },
+  { name: "Oracle Cloud (OCI)", icon: "oracle", services: ["OKE", "Compute (ARM)", "Terraform provider", "VCN", "Load Balancer", "IAM"] },
+  { name: "AWS", icon: "amazonwebservices", services: ["EC2", "S3", "EKS", "IAM", "VPC", "CloudWatch", "RDS", "Lambda", "Route 53", "ELB", "CloudFormation"] },
+];
+
+export const DEPTH = {
+  pt: {
+    heading: "Em profundidade", cloudTitle: "Nuvem", cloudNote: "Multi-cloud: Kubernetes gerenciado, rede, armazenamento, observabilidade e infraestrutura como código em quatro provedores.",
+    rust: { title: "Rust", icon: "rust", items: ["Yetty: cliente de terminal para Windows e Linux com SSH, SFTP, Telnet, serial e RDP", "ClipForge: app desktop com Iced, tarefas assíncronas e processos externos por vetor de argumentos, sem shell", "Toknix: monitor de uso de tokens de IA com servidor HTTP local, atualização por SSE e AppImage", "Distribuição por GitHub Actions: AppImage para Linux e zip para Windows"] },
+    linux: { title: "Linux", icon: "linux", items: ["Administração de servidores Linux, FreeBSD e OpenBSD desde 2006; Linux e AIX em produção na TIM", "Apps desktop nativos em GTK4 e libadwaita (Zash Terminal, Ashy Terminal, OBS Toys)", "Empacotamento e distribuição: AUR, Debian/Ubuntu, Fedora, openSUSE, Gentoo, NixOS, Flatpak e AppImage", "BigCommunity: código, pacotes e automações para BigLinux e Manjaro desde jan/2025", "Artigos sobre Slackware, Debian, ext2/fsck, MRTG e Nessus"] },
+  },
+  en: {
+    heading: "In depth", cloudTitle: "Cloud", cloudNote: "Multi-cloud: managed Kubernetes, networking, storage, observability and infrastructure as code across four providers.",
+    rust: { title: "Rust", icon: "rust", items: ["Yetty: terminal client for Windows and Linux with SSH, SFTP, Telnet, serial and RDP", "ClipForge: desktop app with Iced, async tasks and external processes via argument arrays, no shell", "Toknix: AI token usage monitor with a local HTTP server, SSE updates and AppImage", "Shipped via GitHub Actions: AppImage for Linux and zip for Windows"] },
+    linux: { title: "Linux", icon: "linux", items: ["Linux, FreeBSD and OpenBSD server administration since 2006; Linux and AIX in production at TIM", "Native desktop apps on GTK4 and libadwaita (Zash Terminal, Ashy Terminal, OBS Toys)", "Packaging and distribution: AUR, Debian/Ubuntu, Fedora, openSUSE, Gentoo, NixOS, Flatpak and AppImage", "BigCommunity: code, packages and automation for BigLinux and Manjaro since Jan 2025", "Articles on Slackware, Debian, ext2/fsck, MRTG and Nessus"] },
+  },
+};

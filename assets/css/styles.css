@@ -234,3 +234,13 @@ details>summary:hover{text-decoration:underline}
 .ph img{width:72px;height:72px;border-radius:18px}
 .dlg-body.solo{grid-template-columns:1fr}
 .dlg-shots.phones{grid-template-columns:minmax(0,300px)}
+
+/* ---------- expertise em profundidade ---------- */
+.lead.sm{font-size:var(--t-md);margin:calc(var(--s3)*-1) 0 var(--s5)}
+.clouds{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s4)}
+.cloud h4,.depth h4{display:flex;align-items:center;gap:var(--s2);font-size:var(--t-lg);letter-spacing:-.01em;margin-bottom:var(--s3)}
+.cloud .chips{margin:0}
+.depth{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s4)}
+.depth li{position:relative;padding-left:1.1rem;margin-bottom:8px;color:var(--mu);font-size:var(--t-sm)}
+.depth li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:1px;background:var(--ac)}
+@media(max-width:900px){.depth,.clouds{grid-template-columns:1fr}}
