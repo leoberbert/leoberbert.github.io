@@ -258,13 +258,14 @@ export const MORE = [
 
 // [domínio pt, domínio en, [[rótulo, ícone|null]]]
 export const STACK = [
-  ["Cloud & Infrastructure", "Cloud & Infrastructure", [["GCP", "googlecloud"], ["Azure", "microsoftazure"], ["OCI", "oracle"], ["AWS", "amazonwebservices"], ["Linux", "linux"]]],
-  ["Containers & Orchestration", "Containers & Orchestration", [["Kubernetes", "kubernetes"], ["OpenShift", "redhatopenshift"], ["Docker", "docker"], ["AKS · GKE · OKE", null]]],
-  ["Observability & Monitoring", "Observability & Monitoring", [["Prometheus", "prometheus"], ["Grafana", "grafana"], ["Elastic (ELK)", "elasticsearch"], ["InfluxDB", "influxdb"], ["OpenTelemetry", "opentelemetry"]]],
-  ["Programming Languages", "Programming Languages", [["Python", "python"], ["Go", "go"], ["Rust", "rust"], ["Shell", "gnubash"], ["Perl", "perl"], ["Java", "openjdk"]]],
-  ["Databases & Messaging", "Databases & Messaging", [["Kafka", "apachekafka"], ["RabbitMQ", "rabbitmq"], ["MongoDB", "mongodb"], ["Redis", "redis"], ["Oracle", "oracle"], ["GemFire · Bigtable", null]]],
-  ["Automation & CI/CD", "Automation & CI/CD", [["Terraform", "terraform"], ["Ansible", "ansible"], ["Jenkins", "jenkins"], ["Git", "git"], ["Kong", "kong"], ["Rundeck", null]]],
-  ["Artificial Intelligence & LLMs", "Artificial Intelligence & LLMs", [["Anthropic", "anthropic"], ["Ollama", "ollama"], ["Piper TTS", null], ["Claude Code · Codex", null]]],
+  ["Cloud & Infrastructure", "Cloud & Infrastructure", [["GCP", "googlecloud"], ["Azure", "microsoftazure"], ["OCI", "oracle"], ["AWS", "amazonwebservices"], ["Linux", "linux"], ["Arch Linux", "archlinux"], ["NixOS", "nixos"], ["Debian", "debian"], ["Fedora", "fedora"], ["AIX", null], ["Vagrant", "vagrant"]]],
+  ["Containers & Orchestration", "Containers & Orchestration", [["Kubernetes", "kubernetes"], ["OpenShift", "redhatopenshift"], ["Docker", "docker"], ["Istio", "istio"], ["AKS · GKE · OKE", null], ["Flatpak", "flatpak"]]],
+  ["Observability & Monitoring", "Observability & Monitoring", [["Prometheus", "prometheus"], ["Grafana", "grafana"], ["Elasticsearch", "elasticsearch"], ["Logstash", "logstash"], ["Kibana", "kibana"], ["InfluxDB", "influxdb"], ["Telegraf", null], ["OpenTelemetry", "opentelemetry"], ["AppDynamics", null], ["Graylog", null], ["NetCool", null]]],
+  ["Programming Languages", "Programming Languages", [["Python", "python"], ["Go", "go"], ["Rust", "rust"], ["Kotlin", "kotlin"], ["C++", "cplusplus"], ["TypeScript", "typescript"], ["JavaScript", "javascript"], ["Shell", "gnubash"], ["Perl", "perl"], ["Java", "openjdk"], ["AWK", null], ["PL/SQL", null]]],
+  ["Databases & Messaging", "Databases & Messaging", [["Kafka", "apachekafka"], ["RabbitMQ", "rabbitmq"], ["MongoDB", "mongodb"], ["Redis", "redis"], ["Oracle", "oracle"], ["PostgreSQL", "postgresql"], ["SQLite", "sqlite"], ["GemFire", null], ["Bigtable", "googlecloud"]]],
+  ["Automation & CI/CD", "Automation & CI/CD", [["Terraform", "terraform"], ["Ansible", "ansible"], ["Jenkins", "jenkins"], ["GitHub Actions", "githubactions"], ["GitLab", "gitlab"], ["Git", "git"], ["GitOps", null], ["Rundeck", null], ["Control-M", null], ["Kong", "kong"], ["WSO2", null]]],
+  ["Desktop, Mobile & Tooling", "Desktop, Mobile & Tooling", [["GTK4", "gtk"], ["libadwaita", "gnome"], ["Iced (Rust)", null], ["Jetpack Compose", "android"], ["OBS Studio", "obsstudio"], ["Neovim", "neovim"], ["tmux", "tmux"], ["Wireshark / PCAP", "wireshark"], ["AppImage", null]]],
+  ["Artificial Intelligence & LLMs", "Artificial Intelligence & LLMs", [["Claude / Claude Code", "claude"], ["Gemini CLI", "googlegemini"], ["Codex", null], ["Ollama", "ollama"], ["Anthropic API", "anthropic"], ["Piper TTS · sherpa-onnx", null], ["scikit-learn", null]]],
 ];
 
 export const ARTICLES = [
