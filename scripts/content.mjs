@@ -225,13 +225,13 @@ export const PROJECTS = [
     tech: ["Windows", "SSH", "SFTP"],
   },
   {
-    id: "droidndi", name: "DroidNDI", repo: null, icon: "droidndi.svg", site: "https://www.zashcrt.com/droidndi.html", siteLabel: { pt: "Política de privacidade", en: "Privacy policy" }, lic: null,
+    id: "droidndi", name: "DroidNDI", repo: null, icon: "droidndi.svg", play: "https://play.google.com/store/apps/details?id=com.droidndi.app", site: "https://www.zashcrt.com/droidndi.html", siteLabel: { pt: "Política de privacidade", en: "Privacy policy" }, lic: null,
     tag: { pt: "Android · NDI · OBS Studio", en: "Android · NDI · OBS Studio" }, shots: [],
     tagline: { pt: "App gratuito e sem anúncios que transforma o celular em câmera NDI para o OBS, sem cabos e sem placa de captura.", en: "A free, ad-free app that turns your phone into an NDI camera for OBS — no cables, no capture card." },
     problem: { pt: "Quem transmite ao vivo precisa de uma câmera melhor do que a webcam, mas cabos e placas de captura custam caro e complicam a montagem.", en: "Live streamers need a better camera than a webcam, but cables and capture cards are costly and complicate the setup." },
     features: { pt: ["Envia vídeo e áudio do celular para receptores NDI na rede local, como o OBS", "Sem cabos e sem placa de captura", "Sem conta e sem servidor próprio: as transmissões não são armazenadas", "Gratuito e sem anúncios, hoje tratado como ferramenta de trabalho para quem transmite ao vivo"], en: ["Sends phone video and audio to NDI receivers on the local network, such as OBS", "No cables and no capture card", "No account and no own server: streams are not stored", "Free and ad-free, now treated as a working tool for people who stream live"] },
     tech: ["Kotlin", "Android", "NDI"],
-    note: { pt: "Código-fonte privado.", en: "Closed source." },
+    note: { pt: "Disponível na Google Play. Código-fonte privado.", en: "Available on Google Play. Closed source." },
   },
   {
     id: "niriun", name: "Niriun", repo: "leoberbert/Niriun", icon: "niriun.webp", lic: "Apache-2.0", second: { repo: "leoberbert/nirium-obs-plugin", label: { pt: "Plugin OBS", en: "OBS plugin" } },

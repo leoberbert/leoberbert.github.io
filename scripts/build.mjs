@@ -56,6 +56,7 @@ function projectCard(p, L, lang, base, detailId) {
     <div class="meta">${stars}${rel}<span class="meta-i">${esc(p.tech[0])}</span>${p.lic ? `<span class="meta-i">${esc(p.lic)}</span>` : ""}</div>
     <div class="acts">
       <button class="btn sm" type="button" data-open="${detailId}" aria-haspopup="dialog">${lang === "pt" ? "Detalhes" : "Details"}</button>
+      ${p.play ? `<a class="btn sm primary" href="${p.play}" rel="noopener">${I.ext}Google Play</a>` : ""}
       ${p.repo ? `<a class="btn sm ghost" href="https://github.com/${p.repo}" rel="noopener">${I.gh}GitHub</a>` : ""}
       ${p.site ? `<a class="btn sm ghost" href="${p.site}" rel="noopener">${I.ext}${p.siteLabel ? esc(p.siteLabel[lang]) : L.projLabels.site}</a>` : ""}
     </div>
@@ -78,6 +79,7 @@ function projectDialog(p, L, lang, base, id) {
       <h4>${P.features}</h4><ul>${p.features[lang].map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
       <h4>${P.stack}</h4><p class="chips">${p.tech.map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</p>
       <div class="acts">
+        ${p.play ? `<a class="btn primary" href="${p.play}" rel="noopener">${I.ext}Google Play</a>` : ""}
         ${p.repo ? `<a class="btn" href="https://github.com/${p.repo}" rel="noopener">${I.gh}${P.repo}</a>` : ""}
         ${p.second ? `<a class="btn ghost" href="https://github.com/${p.second.repo}" rel="noopener">${I.gh}${esc(p.second.label[lang])}</a>` : ""}
         ${p.site ? `<a class="btn ghost" href="${p.site}" rel="noopener">${I.ext}${p.siteLabel ? esc(p.siteLabel[lang]) : P.site}</a>` : ""}
@@ -111,7 +113,7 @@ function page(lang) {
     "@graph": [
       { "@type": "Person", "@id": SITE.url + "/#person", name: SITE.name, url: SITE.url + "/", image: SITE.url + "/assets/og.png", jobTitle: "Software Engineer III (Java, SRE)", description: L.desc, worksFor: { "@type": "Organization", name: "Bradesco" }, alumniOf: [{ "@type": "CollegeOrUniversity", name: "Estácio" }, { "@type": "CollegeOrUniversity", name: "Universidade do Grande ABC" }], address: { "@type": "PostalAddress", addressLocality: "Santo André", addressRegion: "SP", addressCountry: "BR" }, sameAs: [SITE.linkedin, SITE.github], knowsLanguage: ["pt", "en", "es"], knowsAbout: ["Java", "Spring", "Maven", "Microservices", "Google Cloud", "Microsoft Azure", "Oracle Cloud Infrastructure", "Amazon Web Services", "Rust", "Linux", "Site Reliability Engineering", "Platform Engineering", "Observability", "Kubernetes", "DevOps", "Distributed systems", "Open source software"] },
       { "@type": "WebSite", "@id": SITE.url + "/#site", url: SITE.url + "/", name: SITE.name, inLanguage: ["pt-BR", "en"], publisher: { "@id": SITE.url + "/#person" } },
-      ...PROJECTS.map((p) => ({ "@type": p.repo ? "SoftwareSourceCode" : "SoftwareApplication", name: p.name, description: p.tagline[lang], ...(p.repo ? { codeRepositoryUrl: `https://github.com/${p.repo}` } : {}), programmingLanguage: p.tech[0], author: { "@id": SITE.url + "/#person" } })),
+      ...PROJECTS.map((p) => ({ "@type": p.repo ? "SoftwareSourceCode" : "SoftwareApplication", name: p.name, description: p.tagline[lang], ...(p.play ? { downloadUrl: p.play } : {}), ...(p.repo ? { codeRepositoryUrl: `https://github.com/${p.repo}` } : {}), programmingLanguage: p.tech[0], author: { "@id": SITE.url + "/#person" } })),
     ],
   };
 
