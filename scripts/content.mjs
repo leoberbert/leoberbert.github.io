@@ -234,12 +234,13 @@ export const PROJECTS = [
     note: { pt: "Disponível na Google Play. Código-fonte privado.", en: "Available on Google Play. Closed source." },
   },
   {
-    id: "niriun", name: "Niriun", repo: "leoberbert/Niriun", icon: "niriun.webp", lic: "Apache-2.0", second: { repo: "leoberbert/nirium-obs-plugin", label: { pt: "Plugin OBS", en: "OBS plugin" } },
+    id: "niriun", name: "Niriun", repo: null, icon: "niriun.webp", play: "https://play.google.com/store/apps/details?id=com.niriun.app", site: "https://leoberbert.github.io/Niriun/PRIVACY", siteLabel: { pt: "Política de privacidade", en: "Privacy policy" }, lic: null, second: { repo: "leoberbert/nirium-obs-plugin", label: { pt: "Plugin OBS", en: "OBS plugin" } },
     tag: { pt: "Android · OBS Studio", en: "Android · OBS Studio" }, shots: ["niriun-1"], phone: true,
     tagline: { pt: "Transforma o celular em câmera sem fio para o OBS, com tally.", en: "Turns your phone into a wireless OBS camera, with tally." },
     problem: { pt: "Transmitir ao vivo com boa câmera exige cabos, placa de captura ou drivers de câmera virtual.", en: "Live streaming with a good camera takes cables, a capture card or virtual camera drivers." },
     features: { pt: ["Vídeo H.264 ou HEVC até 4K/60 com áudio Opus, por Wi-Fi ou USB", "Tally: borda magenta no ar, âmbar no preview", "Dupla confirmação antes de parar a transmissão ao vivo", "Plugin próprio para OBS Studio no Windows e Linux", "Sem anúncios e sem coleta de dados"], en: ["H.264 or HEVC video up to 4K/60 with Opus audio, over Wi-Fi or USB", "Tally: magenta border on air, amber on preview", "Double confirmation before stopping a live stream", "Own OBS Studio plugin for Windows and Linux", "No ads and no data collection"] },
     tech: ["Kotlin", "Jetpack Compose", "C++", "OBS Studio"],
+    note: { pt: "Disponível na Google Play. Código-fonte do app privado; o plugin para OBS é aberto.", en: "Available on Google Play. App source is private; the OBS plugin is open." },
   },
   {
     id: "clipforge", name: "ClipForge", repo: "leoberbert/ClipForge", icon: "clipforge.webp", lic: null,
