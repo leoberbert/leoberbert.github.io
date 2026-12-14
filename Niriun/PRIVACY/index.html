@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Política de Privacidade do Niriun: câmera, microfone, transmissão pela rede local, configurações e contribuições via Pix.">
+  <meta name="description" content="Política de Privacidade do Niriun: câmera, microfone, transmissão pela rede local ou direto para plataformas, chaves de transmissão, configurações e contribuições via Pix.">
   <meta name="color-scheme" content="dark light">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='26' fill='%23820AD1'/%3E%3Ccircle cx='54' cy='54' r='26' fill='%23fff'/%3E%3Ccircle cx='54' cy='54' r='18' fill='%23820AD1'/%3E%3Ccircle cx='54' cy='54' r='8' fill='%23fff'/%3E%3C/svg%3E">
   <title>Política de Privacidade — Niriun</title>
@@ -30,13 +30,13 @@
     </div>
     <h1>Política de Privacidade</h1>
     <p class="lead">Entenda como a câmera, o microfone e as informações do aplicativo são utilizados.</p>
-    <p class="date muted">Última atualização: <time datetime="2026-12-11">11 de dezembro de 2026</time></p>
+    <p class="date muted">Última atualização: <time datetime="2026-12-14">14 de dezembro de 2026</time></p>
   </div>
 </header>
 <main id="conteudo" class="wrap">
   <aside class="summary" aria-label="Resumo da política">
-    <p><strong>O Niriun não coleta, não armazena em servidores e não compartilha dados pessoais.</strong> Não há contas, anúncios, análise de uso (analytics) nem servidores do desenvolvedor.</p>
-    <p>O aplicativo transforma o celular em câmera sem fio para o OBS Studio. Vídeo e áudio vão somente para o computador da sua rede local que roda o plugin Niriun para OBS.</p>
+    <p><strong>O Niriun não coleta, não armazena em servidores e não compartilha dados pessoais com o desenvolvedor.</strong> Não há contas, anúncios, análise de uso (analytics) nem servidores do desenvolvedor.</p>
+    <p>O aplicativo transforma o celular em câmera sem fio para o OBS Studio. No modo OBS, vídeo e áudio vão somente para o computador da sua rede local. No modo de transmissão direta, que você inicia e escolhe, vídeo e áudio vão para a plataforma ou servidor de destino que você configurou.</p>
   </aside>
   <nav aria-label="Seções da política">
     <strong>Nesta página</strong>
@@ -55,6 +55,10 @@
       <dd>Capturar o áudio enviado ao computador. Pode ser desligado nas configurações.</dd>
       <dt>Rede local (Wi-Fi)</dt>
       <dd>Anunciar o celular e enviar vídeo e áudio ao computador que roda o plugin Niriun para OBS, e receber dele o estado do tally.</dd>
+      <dt>Internet e estado da rede</dt>
+      <dd>Na transmissão direta, enviar vídeo e áudio ao destino escolhido por RTMP ou RTMPS, retomar a conexão após quedas e mostrar o tipo de rede (Wi-Fi, cabo ou móvel). O modo OBS só funciona em Wi-Fi, cabo de rede ou USB.</dd>
+      <dt>Chaves de transmissão</dt>
+      <dd>Guardar a chave e o endereço do servidor de cada destino para que você não precise digitá-los de novo.</dd>
       <dt>Notificações</dt>
       <dd>Mostrar a notificação obrigatória enquanto a transmissão está ativa em segundo plano.</dd>
       <dt>Manter a tela e a CPU ativas</dt>
@@ -63,12 +67,13 @@
   </section>
   <section id="destino">
     <h2>3. Para onde vão os dados</h2>
-    <p>Vídeo e áudio são enviados <strong>somente</strong> ao computador da sua rede local que iniciou a conexão com o aplicativo. Eles não passam por nenhum servidor do desenvolvedor nem de terceiros, e o aplicativo não grava vídeo ou áudio no aparelho.</p>
-    <p>O aplicativo guarda no próprio aparelho apenas suas preferências (câmera escolhida, espelhamento, brilho, contraste, tela de parada etc.). Esses dados não saem do celular e são apagados ao desinstalar o aplicativo ou limpar seus dados.</p>
+    <p><strong>Modo OBS:</strong> vídeo e áudio são enviados somente ao computador da sua rede local que iniciou a conexão com o aplicativo.</p>
+    <p><strong>Transmissão direta:</strong> ao tocar no botão vermelho com uma plataforma selecionada (YouTube, Facebook, Instagram, Twitch, Kick, TikTok, Restream, SOOP ou outro servidor), o aplicativo envia vídeo e áudio ao endereço configurado, junto com a chave de transmissão necessária para autenticar o envio. O que a plataforma faz com esse conteúdo é regido pela política dela. Nada passa por servidores do desenvolvedor, e o envio só ocorre enquanto você mantém a transmissão ativa.</p>
+    <p>O aplicativo não grava vídeo ou áudio no aparelho. Guarda apenas suas preferências (câmera escolhida, espelhamento, brilho, contraste, destino e endereço dos servidores etc.). As chaves de transmissão ficam criptografadas com o Android Keystore. Tudo isso permanece no celular e é apagado ao desinstalar o aplicativo ou limpar seus dados.</p>
   </section>
   <section id="terceiros">
     <h2>4. Serviços de terceiros</h2>
-    <p>O aplicativo não inclui SDKs de publicidade, rastreamento ou análise. O link "Plugin Niriun para OBS" abre o navegador no GitHub, que tem sua própria política de privacidade.</p>
+    <p>O aplicativo não inclui SDKs de publicidade, rastreamento ou análise. O envio por RTMP usa a biblioteca de código aberto RootEncoder (Apache 2.0), executada no próprio aparelho. O link "Plugin Niriun para OBS" abre o navegador no GitHub, que tem sua própria política de privacidade. Ao transmitir, você também se sujeita aos termos e à política da plataforma de destino.</p>
   </section>
   <section id="pix">
     <h2>5. Contribuições voluntárias via Pix</h2>
@@ -81,7 +86,8 @@
   </section>
   <section id="seguranca">
     <h2>7. Segurança</h2>
-    <p>A transmissão acontece dentro da sua rede local. Use uma rede de confiança, pois o vídeo e o áudio trafegam nela sem criptografia adicional.</p>
+    <p>No modo OBS, a transmissão acontece dentro da sua rede local. Use uma rede de confiança, pois o vídeo e o áudio trafegam nela sem criptografia adicional.</p>
+    <p>Na transmissão direta, prefira endereços <strong>rtmps://</strong>, que protegem o conteúdo e a chave. Com <strong>rtmp://</strong> (sem criptografia), o vídeo, o áudio e a chave podem ser interceptados na rede, e o aplicativo avisa quando isso acontece. Quem tiver a chave pode transmitir no seu canal: não a compartilhe e gere uma nova na plataforma se suspeitar de vazamento.</p>
   </section>
   <section id="contato">
     <h2>8. Alterações e contato</h2>
