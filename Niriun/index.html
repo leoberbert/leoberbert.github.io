@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Niriun: transforme o celular Android em câmera sem fio para o OBS Studio e transmita ao vivo direto para YouTube, Twitch e outras plataformas.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='26' fill='%23820AD1'/%3E%3Ccircle cx='54' cy='54' r='26' fill='%23fff'/%3E%3Ccircle cx='54' cy='54' r='18' fill='%23820AD1'/%3E%3Ccircle cx='54' cy='54' r='8' fill='%23fff'/%3E%3C/svg%3E">
+  <title>Niriun - câmera sem fio para o OBS Studio</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0f0a18;--panel:#1a1228;--text:#f1ecf8;--muted:#c1b6d1;--accent:#b794f6;--line:#3a2d52}
+    *{box-sizing:border-box}html{scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--accent);text-underline-offset:4px;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid var(--accent);outline-offset:5px;border-radius:3px}
+    .wrap{width:min(100% - 40px,880px);margin:auto}header{padding:48px 0 32px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.03em}.brand svg{width:42px;height:42px;flex-shrink:0}
+    h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.13;letter-spacing:-.035em;margin:28px 0 16px}h2{font-size:1.35rem;line-height:1.4;margin:0 0 16px}p{margin:0 0 16px}.muted{color:var(--muted)}.date{font-size:.9rem}.lead{font-size:1.1rem;max-width:700px}
+    main{padding:32px 0 48px}.summary{padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--panel);margin-bottom:32px}.summary p:last-child{margin:0}nav{margin-bottom:40px}nav ul{display:flex;flex-wrap:wrap;gap:8px 24px;list-style:none;padding:0;margin:12px 0}nav a{font-size:.95rem}
+    section{padding:28px 0;border-top:1px solid var(--line)}ul{padding-left:24px}li{margin-bottom:10px}.data-list{margin:0}.data-list dt{font-weight:700;margin-top:20px}.data-list dd{margin:4px 0 0;color:var(--muted)}footer{padding:24px 0 40px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}.skip{position:absolute;left:16px;top:-100px;padding:8px 16px;background:var(--panel)}.skip:focus{top:12px}
+    @media(max-width:480px){.wrap{width:calc(100% - 32px)}header{padding-top:28px}.summary{padding:20px}body{font-size:16px}}
+    @media(prefers-color-scheme:light){:root{color-scheme:light;--bg:#faf8fd;--panel:#f0eafa;--text:#241838;--muted:#5a4a75;--accent:#6a2fc4;--line:#d9cdee}}
+    @media print{body{background:white;color:black;font-size:11pt}.wrap{width:100%}header,main,section,footer{padding:12px 0}nav,.skip{display:none}.summary{background:none;border:1px solid #bbb}a,.muted,.data-list dd,footer{color:black}h1{font-size:26pt}h2{break-after:avoid}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><svg viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" rx="26" fill="#820AD1"/><circle cx="54" cy="54" r="26" fill="#fff"/><circle cx="54" cy="54" r="18" fill="#820AD1"/><circle cx="54" cy="54" r="8" fill="#fff"/></svg><span>Niriun</span></div>
+    <h1>O celular como câmera para o OBS e para suas lives</h1>
+    <p class="lead">Niriun é um aplicativo Android que transforma o celular em câmera sem fio para o OBS Studio e também transmite ao vivo direto para o YouTube, Twitch, Facebook e outras plataformas.</p>
+    <p lang="en" class="muted">Niriun is an Android app that turns your phone into a wireless camera for OBS Studio and can also stream live directly to YouTube, Twitch, Facebook and other platforms.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section>
+    <h2>O que o app faz</h2>
+    <ul>
+      <li><strong>Câmera sem fio para o OBS:</strong> envia vídeo e áudio pela rede local ao plugin Niriun no OBS Studio, com indicação de tally (no ar e prévia).</li>
+      <li><strong>Transmissão ao vivo direta:</strong> envia por RTMP/RTMPS para YouTube, Twitch, Facebook, Instagram, Kick, TikTok e outros destinos, usando a chave de transmissão.</li>
+      <li><strong>Login opcional com o YouTube:</strong> em vez de copiar a chave, você entra com sua conta Google. O Niriun cria a transmissão no seu canal, escolhe uma live programada, leva a live ao ar e a encerra quando você para. Veja o que é acessado na <a href="PRIVACY/">Política de Privacidade</a>.</li>
+    </ul>
+    <p lang="en" class="muted"><strong>YouTube sign-in (optional):</strong> the app uses the YouTube Data API only to create, start and end the user's own live broadcast, list their scheduled broadcasts and read the channel name. No YouTube data is sent to the developer.</p>
+  </section>
+  <section>
+    <h2>Baixar</h2>
+    <p><a href="https://play.google.com/store/apps/details?id=com.niriun.app">Niriun no Google Play</a> · <a href="https://github.com/leoberbert/nirium-obs-plugin">Plugin Niriun para OBS Studio</a></p>
+  </section>
+  <section>
+    <h2>Privacidade e contato</h2>
+    <p><a href="PRIVACY/">Política de Privacidade</a>. O Niriun não coleta dados no servidor do desenvolvedor, não tem anúncios nem análise de uso.</p>
+    <p>Desenvolvedor: Leonardo Berbert Gomes · <a href="mailto:leo4berbert@gmail.com">leo4berbert@gmail.com</a></p>
+  </section>
+</main>
+<footer><div class="wrap">Niriun é um projeto independente, sem vínculo com o Iriun nem com o OBS Project. OBS Studio é marca de seus respectivos proprietários.</div></footer>
+</body>
+</html>
