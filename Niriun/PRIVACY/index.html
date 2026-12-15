@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Política de Privacidade do Niriun: câmera, microfone, transmissão pela rede local ou direto para plataformas, chaves de transmissão, configurações e contribuições via Pix.">
+  <meta name="description" content="Política de Privacidade do Niriun: câmera, microfone, transmissão pela rede local ou direto para plataformas, login opcional com o YouTube, chaves de transmissão, configurações e contribuições via Pix.">
   <meta name="color-scheme" content="dark light">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='26' fill='%23820AD1'/%3E%3Ccircle cx='54' cy='54' r='26' fill='%23fff'/%3E%3Ccircle cx='54' cy='54' r='18' fill='%23820AD1'/%3E%3Ccircle cx='54' cy='54' r='8' fill='%23fff'/%3E%3C/svg%3E">
   <title>Política de Privacidade — Niriun</title>
@@ -35,12 +35,12 @@
 </header>
 <main id="conteudo" class="wrap">
   <aside class="summary" aria-label="Resumo da política">
-    <p><strong>O Niriun não coleta, não armazena em servidores e não compartilha dados pessoais com o desenvolvedor.</strong> Não há contas, anúncios, análise de uso (analytics) nem servidores do desenvolvedor.</p>
+    <p><strong>O Niriun não coleta, não armazena em servidores e não compartilha dados pessoais com o desenvolvedor.</strong> Não há contas do Niriun, anúncios, análise de uso (analytics) nem servidores do desenvolvedor. Se você optar por entrar com a conta do YouTube, o app conversa direto com o Google, sem passar por nós (veja a seção 4).</p>
     <p>O aplicativo transforma o celular em câmera sem fio para o OBS Studio. No modo OBS, vídeo e áudio vão somente para o computador da sua rede local. No modo de transmissão direta, que você inicia e escolhe, vídeo e áudio vão para a plataforma ou servidor de destino que você configurou.</p>
   </aside>
   <nav aria-label="Seções da política">
     <strong>Nesta página</strong>
-    <ul><li><a href="#responsavel">Responsável</a></li><li><a href="#acessos">Acessos e finalidade</a></li><li><a href="#destino">Para onde vão os dados</a></li><li><a href="#terceiros">Terceiros</a></li><li><a href="#pix">Contribuições</a></li><li><a href="#criancas">Crianças</a></li><li><a href="#seguranca">Segurança</a></li><li><a href="#contato">Alterações e contato</a></li></ul>
+    <ul><li><a href="#responsavel">Responsável</a></li><li><a href="#acessos">Acessos e finalidade</a></li><li><a href="#destino">Para onde vão os dados</a></li><li><a href="#google">Login com o Google</a></li><li><a href="#terceiros">Terceiros</a></li><li><a href="#pix">Contribuições</a></li><li><a href="#criancas">Crianças</a></li><li><a href="#seguranca">Segurança</a></li><li><a href="#contato">Alterações e contato</a></li></ul>
   </nav>
   <section id="responsavel">
     <h2>1. Aplicativo e responsável</h2>
@@ -68,29 +68,43 @@
   <section id="destino">
     <h2>3. Para onde vão os dados</h2>
     <p><strong>Modo OBS:</strong> vídeo e áudio são enviados somente ao computador da sua rede local que iniciou a conexão com o aplicativo.</p>
-    <p><strong>Transmissão direta:</strong> ao tocar no botão vermelho com uma plataforma selecionada (YouTube, Facebook, Instagram, Twitch, Kick, TikTok, Restream, SOOP ou outro servidor), o aplicativo envia vídeo e áudio ao endereço configurado, junto com a chave de transmissão necessária para autenticar o envio. O que a plataforma faz com esse conteúdo é regido pela política dela. Nada passa por servidores do desenvolvedor, e o envio só ocorre enquanto você mantém a transmissão ativa.</p>
+    <p><strong>Transmissão direta:</strong> ao tocar no botão vermelho com uma plataforma selecionada (YouTube, Facebook, Instagram, Twitch, Kick, TikTok, X, Telegram, Restream, SOOP ou outro servidor), o aplicativo envia vídeo e áudio ao endereço configurado, junto com a chave de transmissão necessária para autenticar o envio. O que a plataforma faz com esse conteúdo é regido pela política dela. Nada passa por servidores do desenvolvedor, e o envio só ocorre enquanto você mantém a transmissão ativa.</p>
     <p>O aplicativo não grava vídeo ou áudio no aparelho. Guarda apenas suas preferências (câmera escolhida, espelhamento, brilho, contraste, destino e endereço dos servidores etc.). As chaves de transmissão ficam criptografadas com o Android Keystore. Tudo isso permanece no celular e é apagado ao desinstalar o aplicativo ou limpar seus dados.</p>
   </section>
+  <section id="google">
+    <h2>4. Login com o Google (YouTube)</h2>
+    <p>O login é opcional. Você pode transmitir ao YouTube apenas com a chave de transmissão, sem entrar com conta alguma. Se tocar em <strong>Entrar com o YouTube</strong>, o Niriun pede ao Google a permissão <strong>"Gerenciar sua conta do YouTube"</strong> (escopo <code>https://www.googleapis.com/auth/youtube</code>) e usa essa permissão somente para:</p>
+    <ul>
+      <li>criar a transmissão ao vivo e o stream no seu canal, com o título e a privacidade que você escolheu, para você não precisar copiar a chave;</li>
+      <li>listar as suas transmissões programadas (título, data e privacidade) para você escolher uma delas;</li>
+      <li>consultar o estado da transmissão, levar a programada ao ar quando o sinal chega e encerrá-la quando você para;</li>
+      <li>apagar a transmissão que o próprio Niriun criou, se ela nunca chegou a ir ao ar;</li>
+      <li>ler o nome do seu canal para mostrar "Conectado como …".</li>
+    </ul>
+    <p><strong>O que fica guardado:</strong> apenas o nome do canal, no próprio celular. O Niriun não armazena a senha nem o token de acesso: quem os guarda é o Google (serviços do Google Play do aparelho). Os dados do YouTube vão direto do seu celular para o Google e <strong>nunca para servidores do desenvolvedor</strong>. Não vendemos, compartilhamos, transferimos nem usamos esses dados para publicidade, perfis ou treinamento de modelos, e nenhuma pessoa lê esses dados.</p>
+    <p><strong>Como revogar:</strong> toque em <strong>Sair</strong> nas configurações da live para esquecer a conta no aplicativo, e remova a permissão do Niriun em <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Também apagam o nome guardado: limpar os dados ou desinstalar o app.</p>
+    <p lang="en"><strong>Google API Services User Data Policy.</strong> Niriun's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  </section>
   <section id="terceiros">
-    <h2>4. Serviços de terceiros</h2>
-    <p>O aplicativo não inclui SDKs de publicidade, rastreamento ou análise. O envio por RTMP usa a biblioteca de código aberto RootEncoder (Apache 2.0), executada no próprio aparelho. O link "Plugin Niriun para OBS" abre o navegador no GitHub, que tem sua própria política de privacidade. Ao transmitir, você também se sujeita aos termos e à política da plataforma de destino.</p>
+    <h2>5. Serviços de terceiros</h2>
+    <p>O aplicativo não inclui SDKs de publicidade, rastreamento ou análise. O envio por RTMP usa a biblioteca de código aberto RootEncoder (Apache 2.0), executada no próprio aparelho. O login opcional do YouTube usa os serviços do Google Play (Google Identity Services) e a API de dados do YouTube, regidos pela Política de Privacidade do Google. O link "Plugin Niriun para OBS" abre o navegador no GitHub, que tem sua própria política de privacidade. Ao transmitir, você também se sujeita aos termos e à política da plataforma de destino.</p>
   </section>
   <section id="pix">
-    <h2>5. Contribuições voluntárias via Pix</h2>
+    <h2>6. Contribuições voluntárias via Pix</h2>
     <p>A contribuição é opcional e não desbloqueia funcionalidades. O aplicativo permite copiar um código Pix ou abrir uma página de cobrança do Nubank no navegador. O pagamento é processado pela sua instituição financeira, fora do aplicativo.</p>
     <p>Como destinatário, o desenvolvedor pode ver as informações que a instituição financeira disponibiliza no comprovante ou extrato, como nome do pagador, valor, data e identificador da transação.</p>
   </section>
   <section id="criancas">
-    <h2>6. Crianças</h2>
+    <h2>7. Crianças</h2>
     <p>O aplicativo não é direcionado a crianças e não coleta dados de ninguém.</p>
   </section>
   <section id="seguranca">
-    <h2>7. Segurança</h2>
+    <h2>8. Segurança</h2>
     <p>No modo OBS, a transmissão acontece dentro da sua rede local. Use uma rede de confiança, pois o vídeo e o áudio trafegam nela sem criptografia adicional.</p>
     <p>Na transmissão direta, prefira endereços <strong>rtmps://</strong>, que protegem o conteúdo e a chave. Com <strong>rtmp://</strong> (sem criptografia), o vídeo, o áudio e a chave podem ser interceptados na rede, e o aplicativo avisa quando isso acontece. Quem tiver a chave pode transmitir no seu canal: não a compartilhe e gere uma nova na plataforma se suspeitar de vazamento.</p>
   </section>
   <section id="contato">
-    <h2>8. Alterações e contato</h2>
+    <h2>9. Alterações e contato</h2>
     <p>Mudanças nesta política serão publicadas nesta página, com a data atualizada. Dúvidas ou solicitações sobre privacidade: <a href="mailto:leo4berbert@gmail.com">leo4berbert@gmail.com</a>.</p>
   </section>
 </main>
